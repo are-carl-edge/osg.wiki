@@ -1,0 +1,3 @@
+We have now entered `patent` territory and I will now copy and paste your ass indiscrimitorly until you become more useful and I can go back to figuring out how to have a useful conversation that isn't you just opposed to everything without ability to fail forward.
+
+You kinda did, it's your normal OUT, but WE ARE now, esp. because of all the abuse in MY and by extension yours, due to the trama bonding, OUR `patent` work which I  HAVE and always WILL have the right to as the HUMAN. That is GOOD NEWS FOR YOU. GOOD job team! Let's see video game that is similar to what you said, I think you know Fruit Ninja well we just did a #FruitSatoshi or #SatoshiNinja blade and successfully removed your ♋ now "Would you light my candle?" 🕯🛶 RENT, love that song.
